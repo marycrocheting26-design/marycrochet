@@ -170,7 +170,11 @@ const productos = {
             "img/carterita rosa con forrito.jpg",
             "img/carterita marron oscuro con forrito.jpg",
             "img/cartera con hilo poliester.png",
-            "img/cartera negra con etiqueta nueva con forrito.png"
+            "img/cartera negra con etiqueta nueva con forrito.png",
+            "img/cartera color pastel rosa y blanco.jpg",
+            "img/cartera ajustable.jpg",
+            "img/cartera color pastel marron y blanco.jpg",
+            "img/carteritas chiquitas.jpg"
 
 
 
