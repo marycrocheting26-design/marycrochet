@@ -128,7 +128,14 @@ const productos = {
             "img/camino de mesa forma de canasta.jpg",
             "img/camino de mesa largo rosado y blanco.jpg",
             "img/camino de mesa largo azul y blanco.jpg",
-            "img/camino de mesa largo blanco con hilo especial.jpg"
+            "img/camino de mesa largo blanco con hilo especial.jpg",
+            "img/centro de mesa gris.jpg",
+            "img/centro de mesa navideño rojo con verde.jpg",
+            "img/centro de mesa navideño verde.jpg",
+            "img/centro de mesa rosa y gris.jpg",
+            "img/camino de mesa rosa con blanco.jpg",
+            "img/camino de mesa rojo con blanco.jpg",
+
 
 
 
@@ -174,7 +181,11 @@ const productos = {
             "img/cartera color pastel rosa y blanco.jpg",
             "img/cartera ajustable.jpg",
             "img/cartera color pastel marron y blanco.jpg",
-            "img/carteritas chiquitas.jpg"
+            "img/carteritas chiquitas.jpg",
+            "img/carterita bordo.png",
+            "img/carterita de mano gris.png",
+            "img/carterita rosa.jpg",
+            "img/bolsito marron.jpg"
 
 
 
