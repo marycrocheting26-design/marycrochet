@@ -72,6 +72,75 @@ if (producto) {
 
     tarjeta.appendChild(imagenElemento);
 
+
+// ==========================================
+// CONSULTAR MODELO POR WHATSAPP
+// ==========================================
+
+// Número del modelo
+const numeroModelo = String(indice + 1).padStart(2, "0");
+
+// Identificar el nombre del diseño
+const nombreDiseno = imagen
+    .split("/")
+    .pop()
+    .replace(/\.[^.]+$/, "");
+
+// Enlace directo a la fotografía
+const enlaceImagen = new URL(
+    imagen,
+    "https://marycrochet.com.ar/"
+).href;
+
+// Contenedor de la consulta
+const consulta = document.createElement("div");
+
+consulta.classList.add("consulta-modelo");
+
+// Etiqueta con el número del modelo
+const etiquetaModelo = document.createElement("span");
+
+etiquetaModelo.classList.add("numero-modelo");
+
+etiquetaModelo.textContent = "Modelo " + numeroModelo;
+
+// Mensaje personalizado de WhatsApp
+const mensaje = `Hola Mary 💕
+Me encantó uno de tus diseños de crochet.
+
+🧶 Categoría: ${producto.titulo}
+✨ Modelo: ${numeroModelo}
+📌 Diseño: ${nombreDiseno}
+
+Quisiera consultar el precio y si se puede personalizar en otros colores o medidas.
+
+Este es el modelo que me gustó:
+${enlaceImagen}`;
+
+const numero = "5493757462911";
+
+// Crear el botón
+const botonConsultar = document.createElement("a");
+
+botonConsultar.classList.add("boton-consultar-modelo");
+
+botonConsultar.href =
+    `https://wa.me/${numero}?text=${encodeURIComponent(mensaje)}`;
+
+botonConsultar.target = "_blank";
+
+botonConsultar.rel = "noopener noreferrer";
+
+botonConsultar.textContent = "💬 Consultar modelo";
+
+// Agregar los elementos a la tarjeta
+consulta.appendChild(etiquetaModelo);
+
+consulta.appendChild(botonConsultar);
+
+tarjeta.appendChild(consulta);
+
+
     galeria.appendChild(tarjeta);
 
 

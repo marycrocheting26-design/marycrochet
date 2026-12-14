@@ -32,7 +32,8 @@ const productos = {
             "img/juego de baño marron lineas rojas.jpg",
             "img/juego de baño marrones.jpg",
             "img/juego de baño verde agua con negro.jpg",
-            "img/juego de baño gris con rosa.png"
+            "img/juego de baño gris con rosa.png",
+            "img/juego de baño chocolate con moño.jpg"
 
 
 
@@ -278,6 +279,23 @@ const productos = {
             
 
         ]
+
+    },
+
+    "Polleras": {
+
+        titulo: "Polleras playeras",
+
+        descripcion:
+        " Polleras playeras con diseños fescos y delicados, ideales para disfrutar del verano con un estilo único y artesanal.",
+
+        imagenes: [
+            "img/pollera blanca larguita.png",
+            "img/pollera blanca ajustable.png",
+            "img/pollera gris ajustable.png"
+        ]
+
+
 
     }
 

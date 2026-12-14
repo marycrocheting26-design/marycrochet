@@ -3767,4 +3767,113 @@ a{
 }
 
 
+/* =========================================================
+   CONSULTA PERSONALIZADA POR MODELO
+========================================================= */
+
+.consulta-modelo {
+    position: relative;
+    z-index: 3;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 9px;
+    padding: 15px 6px 8px;
+
+    background: #fffdf9;
+}
+
+/* NÚMERO DEL MODELO */
+
+.numero-modelo {
+    font-family: 'Nunito', sans-serif;
+
+    font-size: .8rem;
+    font-weight: 700;
+
+    color: #8f5a43;
+
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+/* BOTÓN CONSULTAR */
+
+.boton-consultar-modelo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    min-height: 44px;
+
+    padding: 12px 10px;
+
+    background: #8f5a43;
+    color: #ffffff;
+
+    border: 1px solid transparent;
+    border-radius: 30px;
+
+    text-decoration: none;
+    text-align: center;
+
+    font-family: 'Nunito', sans-serif;
+    font-size: .9rem;
+    font-weight: 700;
+
+    box-shadow:
+        0 6px 15px rgba(143, 90, 67, .15);
+
+    transition: .3s ease;
+}
+
+/* EFECTO AL PASAR EL MOUSE */
+
+.boton-consultar-modelo:hover {
+    background: #754733;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 10px 22px rgba(143, 90, 67, .25);
+}
+
+.boton-consultar-modelo:active {
+    transform: scale(.97);
+}
+
+.boton-consultar-modelo:focus-visible {
+    outline: 2px solid #8f5a43;
+    outline-offset: 3px;
+}
+
+/* ADAPTACIÓN A CELULARES */
+
+@media (max-width: 600px) {
+
+    .consulta-modelo {
+        padding: 12px 2px 5px;
+        gap: 6px;
+    }
+
+    .numero-modelo {
+        font-size: .68rem;
+        letter-spacing: 1px;
+    }
+
+    .boton-consultar-modelo {
+        font-size: .75rem;
+
+        padding: 10px 5px;
+
+        border-radius: 20px;
+    }
+
+}
+
+
+
 
